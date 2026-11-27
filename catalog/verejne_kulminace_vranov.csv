@@ -1,0 +1,4 @@
+event_id,obdobi,qin_min_m3s,qin_max_m3s,qout_m3s,max_h_m_n_m,zdroj,strana,typ
+2002_08,srpen 2002,410,430,364,351.61,https://www.pmo.cz/download/mimoradna-priloha-vranovska-prehrada-web.pdf,10,publikovaný souhrn
+2006_spring,březen–duben 2006,482,482,305,,https://www.pmo.cz/download/mimoradna-priloha-vranovska-prehrada-web.pdf,11,publikovaný souhrn
+2006_summer,červen–červenec 2006,577,577,230,,https://www.pmo.cz/download/mimoradna-priloha-vranovska-prehrada-web.pdf,11,publikovaný souhrn

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "reservoir": "Vranov",
+  "event_id": "GITHUB_SYNTHETIC_24H",
+  "data_kind": "synthetic",
+  "datum": "SYNTHETIC_NO_REAL_DATUM",
+  "qin_origin": "independent",
+  "surface_assumption": "Zero by synthetic design",
+  "h0": {
+    "time": "2030-01-01T00:00:00Z",
+    "level_m": 100.0,
+    "datum": "SYNTHETIC_NO_REAL_DATUM"
+  },
+  "thresholds": {
+    "h_mae_m": 0.001,
+    "h_rmse_m": 0.001
+  },
+  "assets": {
+    "intervals": {
+      "file": "intervals.csv",
+      "sha256": "f596ead5bcb07ac80e4f64e4d88764e77efd28c64448c2843e2f4a0cb83b8ff3",
+      "source": "Synthetic GitHub fixture. No field observations.",
+      "units": "m3/s",
+      "time_meaning": "interval_mean"
+    },
+    "levels": {
+      "file": "levels.csv",
+      "sha256": "e4ed29e387a27c391dd9a9ca743bd5d6992592835d49ac1d80e0536c181ab5aa",
+      "source": "Synthetic GitHub fixture. No field observations.",
+      "units": "m",
+      "time_meaning": "instant",
+      "datum": "SYNTHETIC_NO_REAL_DATUM"
+    },
+    "hv": {
+      "file": "hv.csv",
+      "sha256": "1b87bf2ae5f2bccb4dc3c217554b8cb972d84584445ef96e04d45d36fea1a529",
+      "source": "Synthetic GitHub fixture. No field observations.",
+      "units": "m;m3",
+      "time_meaning": "static",
+      "datum": "SYNTHETIC_NO_REAL_DATUM",
+      "valid_from": "2030-01-01T00:00:00Z",
+      "valid_to": "2030-01-02T00:00:00Z"
+    }
+  }
+}

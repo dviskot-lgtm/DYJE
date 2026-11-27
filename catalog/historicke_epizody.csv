@@ -1,0 +1,7 @@
+event_id,typ,obdobi,hladina_v_pracovnich_podkladech,poznamka
+1997_01,povodeň,leden 1997,nedoložena,Nevyužívat pro ověření hladiny.
+2002_08,povodeň,srpen 2002,k dispozici,U přítoků evidovat rekonstrukce a interpolaci.
+2006_spring,povodeň,březen–duben 2006,k dispozici,Oddělit od letní epizody.
+2006_summer,povodeň,červen–červenec 2006,k dispozici,Vykázaný odtok z VD a profil Hamry nejsou táž řada.
+2024_09,povodeň,září 2024,k dispozici,Bilančně odvozený přítok není nezávislý vstup pro validaci hladiny.
+2015_2018,sucho,2015–2018,zde nepotvrzena,Oddělené hodnocení nízkých průtoků.
