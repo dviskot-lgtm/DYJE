@@ -14,3 +14,12 @@ Ukázka je zcela umělá; její výškový systém není Bpv. Smyšlený příto
 - [Povodí Moravy: Vranovská přehrada, s. 10–11](https://www.pmo.cz/download/mimoradna-priloha-vranovska-prehrada-web.pdf). CSV přepisuje vybrané zveřejněné souhrnné hodnoty. Nejde o hodinová měření ani o náhradu originálu; prázdná pole nejsou nuly.
 - [ČHMÚ: historická hydrologická data](https://opendata.chmi.cz/hydrology/historical/data/) a [podmínky otevřených dat ČHMÚ](https://www.chmi.cz/-/kde-najdu-otev%C5%99en%C3%A1-data-%C4%8Dhm%C3%BA-). U každé přidávané řady ověř licenci a uveď sadu, profil, jednotku, časovou konvenci a provedené úpravy. Vodočet na toku není hladina v nádrži.
 - Originální neveřejné sešity, databáze a manipulační dokumenty balíček neobsahuje. Ukládej je mimo Git, dokud nemáš pokryté zveřejnění. Odděluj měření, vyhodnocení správce, náhradní profil, rekonstrukci a simulaci.
+DYJE | Research software for reservoir operation
+
+DYJE is a desktop research application for studying how hydrological forecasts can inform reservoir operation during floods. It was developed as part of doctoral research on the Dyje (Thaya) river basin, with the Vranov Reservoir as the main case study.
+
+The application lets researchers replay historical events, compare simulated reservoir levels and flows with available observations, and run scenarios with different forecast inputs and operating strategies. It exports time series, charts, and reports that document the inputs and assumptions behind each run.
+
+The repository includes a synthetic example for testing and a separate package of open hydrological data from the Czech Hydrometeorological Institute (ČHMÚ). Observations, reconstructed series, and model outputs are kept distinct. Reproducing a simulation does not establish its accuracy against independent observations.
+
+Research use only. DYJE is not intended for real-time reservoir operation, flood warnings, or emergency decisions.
